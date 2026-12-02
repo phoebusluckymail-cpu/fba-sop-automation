@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FBA 运营 SOP AI 自动化 · 交互原型</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 20% 10%, #14304d 0%, #0b1220 45%, #070a12 100%);
+    color: #e8eef7; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    padding: 32px 20px;
+  }
+  .wrap { max-width: 760px; width: 100%; }
+  h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: .5px; }
+  p.lead { color: #9fb3c8; line-height: 1.8; margin: 0 0 28px; font-size: 15px; }
+  .cards { display: grid; gap: 14px; }
+  a.card {
+    display: block; padding: 18px 20px; border-radius: 12px; text-decoration: none; color: inherit;
+    background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.09);
+    transition: transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  a.card:hover { transform: translateY(-2px); border-color: #2f7fd6; background: rgba(47,127,214,.12); }
+  a.card h2 { margin: 0 0 6px; font-size: 17px; }
+  a.card span { color: #8fa6bd; font-size: 13px; line-height: 1.7; }
+  .meta { margin-top: 26px; color: #6b7f95; font-size: 12px; line-height: 1.9; }
+  .meta a { color: #7fb0e0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>FBA 运营 SOP AI 自动化</h1>
+  <p class="lead">
+    把 FBA 运营 SOP 从「人的经验」变成「可量化、可触发、可执行」的流程。<br>
+    下面两个是可点击的交互原型——不用读文档，直接点着走一遍就知道每一步在干什么。
+  </p>
+  <div class="cards">
+    <a class="card" href="prototype/sop-flow-v4.html">
+      <h2>SOP 流程原型 v4 →</h2>
+      <span>FBA 运营 SOP 第一阶段：触发条件 → 判断依据 → 执行动作 → 边界约束</span>
+    </a>
+    <a class="card" href="prototype/event-center-v1.19.html">
+      <h2>事件中心原型 v1.19 →</h2>
+      <span>事件卡、频率卡、执行动作：把「什么时候该做什么」做成可操作的产品</span>
+    </a>
+    <a class="card" href="docs/sop-causal-loop-v5.svg">
+      <h2>因果闭环流程总图 →</h2>
+      <span>各步之间的因果与依赖：改了这一步会影响到哪一步</span>
+    </a>
+  </div>
+  <div class="meta">
+    原型中的商品编号、店铺与经营数据均已脱敏，仅用于演示流程与交互。<br>
+    方法论见 <a href="https://github.com/phoebusluckymail-cpu/fba-sop-automation">GitHub 仓库 README</a>。
+  </div>
+</div>
+</body>
+</html>
