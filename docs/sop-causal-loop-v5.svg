@@ -1,0 +1,1085 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2790 3546" id="fc" style="width:100%;min-width:1600px;background:#FAFAF8;font-family:system-ui,-apple-system,&quot;Microsoft YaHei&quot;,sans-serif"><defs>
+<marker id="mG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="mP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="mB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#185FA5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="mR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#A32D2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="mT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#0F6E56" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="mL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#378ADD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<text x="40" y="30" font-size="18" fill="#2C2C2A" font-weight="500" text-anchor="start">亚马逊运营SOP · 因果闭环流程总图 v5.0</text>
+<text x="460" y="30" font-size="11.5" fill="#5F5E5A" font-weight="400" text-anchor="start">12事件同构8槽 · 实线=因果链 · 菱形=是/否分叉 · 紫虚线=跨事件流转 · [v4改]=张Qi口径修正 · [v5]=10-23会议补入的阈值/口径/取数位置(内联到各事件)</text>
+<rect x="40" y="42" width="14" height="14" rx="4" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="58" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">触发条件(原因)</text>
+<rect x="158" y="42" width="14" height="14" rx="4" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="176" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">风控 / 观测窗</text>
+<rect x="276" y="42" width="14" height="14" rx="4" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="294" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">预警 / 升级</text>
+<rect x="383" y="42" width="14" height="14" rx="4" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="401" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">归因分析 / 验证</text>
+<rect x="512" y="42" width="14" height="14" rx="4" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="530" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">策略动作</text>
+<rect x="586" y="42" width="14" height="14" rx="4" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="604" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">有效→固化</text>
+<polygon points="689,39.0 712.0,49 689,59.0 666.0,49" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="689" y="52.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">判定</text>
+<text x="719" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">=是/否分叉</text>
+<line x1="809" y1="49" x2="839" y2="49" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="843" y="53" font-size="10.5" fill="#444441" font-weight="400" text-anchor="start">=跨事件流转边</text>
+<rect x="1325.3899999999999" y="40" width="589.22" height="18" rx="6" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.7"/>
+<text x="1620" y="52.5" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="middle">v4改: 库存冗余&amp;缺货双向=L2 · 加词属L4·S2抢量 · E12看到货14天不看review · E7含季节备货预热</text>
+<rect x="40" y="96" width="140" height="44" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="110.0" y="122" font-size="11.5" fill="#2C2C2A" font-weight="500" text-anchor="middle">① 原因</text>
+<rect x="200" y="96" width="140" height="44" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="270.0" y="122" font-size="11.5" fill="#2C2C2A" font-weight="500" text-anchor="middle">② 结果·事件</text>
+<rect x="360" y="96" width="160" height="44" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="440.0" y="122" font-size="11.5" fill="#2C2C2A" font-weight="500" text-anchor="middle">③ 预警L1/L2/L3</text>
+<rect x="540" y="96" width="180" height="44" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="630.0" y="122" font-size="11.5" fill="#2C2C2A" font-weight="500" text-anchor="middle">④ 分析/验证·归因</text>
+<line x1="180" y1="118" x2="200" y2="118" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<line x1="340" y1="118" x2="360" y2="118" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<line x1="520" y1="118" x2="540" y2="118" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="82.28" y="75" width="235.44" height="18" rx="6" fill="#FCEBEB" stroke="#F09595" stroke-width="0.7"/>
+<text x="200" y="87.5" font-size="9.5" fill="#791F1F" font-weight="400" text-anchor="middle">闸0 数据延迟: 归因期7天/调价24h内不评判</text>
+<polygon points="790,96.0 855.0,118 790,140.0 725.0,118" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="790" y="121.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">⑤ 原因正确?</text>
+<line x1="720" y1="118" x2="723" y2="118" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="880" y="96" width="170" height="44" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="965" y="122" font-size="11.5" fill="#085041" font-weight="500" text-anchor="middle">⑥ 策略执行</text>
+<line x1="855" y1="118" x2="878" y2="118" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="866" y="106" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<polygon points="1120,96.0 1185.0,118 1120,140.0 1055.0,118" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1120" y="121.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">⑦ 观测有效?</text>
+<line x1="1050" y1="118" x2="1053" y2="118" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1200" y="96" width="150" height="44" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="1275" y="114" font-size="11" fill="#27500A" font-weight="500" text-anchor="middle">固化方案模板</text>
+<text x="1275" y="130" font-size="10" fill="#3B6D11" font-weight="400" text-anchor="middle">回填L0词库/阈值</text>
+<line x1="1185" y1="118" x2="1198" y2="118" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="1170" y="134" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="middle">有效</text>
+<rect x="1400" y="96" width="430" height="56" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8"/>
+<text x="1615" y="118" font-size="11.5" fill="#633806" font-weight="500" text-anchor="middle">⑧ 迭代优化</text>
+<text x="1615" y="136" font-size="10" fill="#854F0B" font-weight="400" text-anchor="middle">换策略 / 修阈值 / 更新词库 / 补归因分支 / 调观测窗</text>
+<polyline points="1120,140 1120,158 1380,158 1380,124 1398,124" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1120,140 1120,158 1380,158 1380,124 1398,124" fill="none" stroke="#BA7517" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="1250" y="152" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<polyline points="790,96 790,76 1850,76 1850,124 1832,124" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="790,96 790,76 1850,76 1850,124 1832,124" fill="none" stroke="#BA7517" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1247.45" y="67" width="105.1" height="18" rx="6" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.7"/>
+<text x="1300" y="79.5" font-size="9.5" fill="#633806" font-weight="400" text-anchor="middle">否·原因错误→换归因</text>
+<rect x="2053.145" y="67" width="393.71" height="18" rx="6" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.7"/>
+<text x="2250" y="79.5" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="middle">[v5]④归因顺序: 先自身原因(运营层承接) → 再反推外部(方案/决策层的事)</text>
+<polyline points="1615,152 1615,176 630,176 630,144" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1615,152 1615,176 630,176 630,144" fill="none" stroke="#BA7517" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="847.45" y="167" width="105.1" height="18" rx="6" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.7"/>
+<text x="900" y="179.5" font-size="9.5" fill="#633806" font-weight="400" text-anchor="middle">⑧迭代→回④二轮分析</text>
+<rect x="40" y="280" width="200" height="26" rx="8" fill="#185FA5" stroke="#185FA5" stroke-width="0.9"/>
+<text x="50" y="297" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="start">A 销量域</text>
+<polyline points="1900,256 140,256 140,278" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1900,256 140,256 140,278" fill="none" stroke="#185FA5" stroke-width="1.1" marker-end="url(#mB)"/>
+<rect x="540" y="280" width="200" height="26" rx="8" fill="#534AB7" stroke="#534AB7" stroke-width="0.9"/>
+<text x="550" y="297" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="start">B 广告域</text>
+<polyline points="1900,256 640,256 640,278" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1900,256 640,256 640,278" fill="none" stroke="#185FA5" stroke-width="1.1" marker-end="url(#mB)"/>
+<rect x="1040" y="280" width="200" height="26" rx="8" fill="#534AB7" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1050" y="297" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="start">B 广告域(续)</text>
+<polyline points="1900,256 1140,256 1140,278" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1900,256 1140,256 1140,278" fill="none" stroke="#185FA5" stroke-width="1.1" marker-end="url(#mB)"/>
+<rect x="1540" y="280" width="200" height="26" rx="8" fill="#D85A30" stroke="#D85A30" stroke-width="0.9"/>
+<text x="1550" y="297" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="start">C 价格域</text>
+<polyline points="1900,256 1640,256 1640,278" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1900,256 1640,256 1640,278" fill="none" stroke="#185FA5" stroke-width="1.1" marker-end="url(#mB)"/>
+<rect x="2040" y="280" width="200" height="26" rx="8" fill="#0F6E56" stroke="#0F6E56" stroke-width="0.9"/>
+<text x="2050" y="297" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="start">D 库存&amp;市场域</text>
+<polyline points="1900,256 2140,256 2140,278" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1900,256 2140,256 2140,278" fill="none" stroke="#185FA5" stroke-width="1.1" marker-end="url(#mB)"/>
+<polyline points="1830,124 1900,124 1900,256" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1830,124 1900,124 1900,256" fill="none" stroke="#185FA5" stroke-width="1.2" marker-end="url(#mB)"/>
+<text x="1892" y="250" font-size="10.5" fill="#0C447C" font-weight="500" text-anchor="end">闭环实例化 → 5域12事件(同构8槽)</text>
+<rect x="40" y="322" width="440" height="28" rx="8" fill="#185FA5" stroke="#185FA5" stroke-width="1"/>
+<text x="52" y="340" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E1 销量波动 · 滚动7天 [v5细分]</text>
+<line x1="260.0" y1="350" x2="260.0" y2="362" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="364" width="440" height="147" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="50" y="379" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="50" y="395" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">滚动7天 ±15%或±5件(一梯队)</text>
+<text x="50" y="410" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">/ &gt;20%或≥3件(二梯队); 涨跌双向</text>
+<text x="50" y="425" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]拆成4个原子事件各自成SOP:</text>
+<text x="50" y="440" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">缓慢增长 / 大幅增长 / 连续增长 / 下降</text>
+<text x="50" y="455" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]“大幅增长”界线=日均DS 1→3+</text>
+<text x="50" y="470" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">(月销30单DS=1, 近3天出10单DS≈3.3);</text>
+<text x="50" y="485" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">仅+20%(7单→8单)=自然波动, 不触发操作</text>
+<text x="50" y="500" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]取数: 领星ERP 的 7/14/30天销量</text>
+<line x1="260.0" y1="511" x2="260.0" y2="523" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="525" width="440" height="117" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="50" y="540" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="50" y="556" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">7天滚动窗; 单日波动不触发</text>
+<text x="50" y="571" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]“率”的双维度口径: 老品梯队 +</text>
+<text x="50" y="586" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">滚动30天月销基数, 再对比近7天</text>
+<text x="50" y="601" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">滚动值算浮动(基数小则率波动大)</text>
+<text x="50" y="616" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]拉数频率: 一天拉一次(数据按天更新)</text>
+<text x="50" y="631" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">当日触发即打标推送观测</text>
+<line x1="260.0" y1="642" x2="260.0" y2="654" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="656" width="440" height="132" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="50" y="671" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="50" y="687" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L1提示; 连续3周期未归因</text>
+<text x="50" y="702" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ L2转人工复盘</text>
+<text x="50" y="717" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">[v5]触发事件 ≠ 触发操作: 可以触发了</text>
+<text x="50" y="732" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">但不做动作, 系统记录“未处理”</text>
+<text x="50" y="747" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">[v5]连续增长: 连续3天/7天仍上涨时,</text>
+<text x="50" y="762" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">把内外部全部情况重新推送,</text>
+<text x="50" y="777" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">进入新一轮判断(保证不漏掉可能性)</text>
+<line x1="260.0" y1="788" x2="260.0" y2="800" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="802" width="440" height="192" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="50" y="817" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="50" y="833" font-size="10" fill="#633806" font-weight="400" text-anchor="start">外: 季节/大盘·竞对进场降价断货·自然位</text>
+<text x="50" y="848" font-size="10" fill="#633806" font-weight="400" text-anchor="start">内: 广告同步?·价格被动?·链接质量</text>
+<text x="50" y="863" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]排查序(每个开关都有取数位置):</text>
+<text x="50" y="878" font-size="10" fill="#633806" font-weight="400" text-anchor="start">① 自身展示量是否上涨 → SP广告</text>
+<text x="50" y="893" font-size="10" fill="#633806" font-weight="400" text-anchor="start">② 自身点击量是否上涨 → SP广告</text>
+<text x="50" y="908" font-size="10" fill="#633806" font-weight="400" text-anchor="start">③ 提炼自身流量词 → SP广告·搜索词报告</text>
+<text x="50" y="923" font-size="10" fill="#633806" font-weight="400" text-anchor="start">④ 查外部: 用该词看竞品近期销量及波动</text>
+<text x="50" y="938" font-size="10" fill="#633806" font-weight="400" text-anchor="start">→ 卖家精灵插件(亚马逊前台无“搜索量”,</text>
+<text x="50" y="953" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[缺口]字段命名与取数口径需修正)</text>
+<text x="50" y="968" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]我方销量↑但广告大盘没涨 → 查竞品/</text>
+<text x="50" y="983" font-size="10" fill="#633806" font-weight="400" text-anchor="start">BSR是否断货 (走 E1→E9 边)</text>
+<line x1="260.0" y1="994" x2="260.0" y2="1006" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="260.0,1009.0 345.0,1026 260.0,1043.0 175.0,1026" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="260.0" y="1029.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="345.0" y1="1026" x2="353.0" y2="1026" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="355.0" y="1015" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="416.0" y="1029.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="260.0" y1="1043" x2="260.0" y2="1053" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="268.0" y="1047" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="40" y="1055" width="440" height="117" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="50" y="1070" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="50" y="1086" font-size="10" fill="#085041" font-weight="400" text-anchor="start">跌+广告没动→转E9; 涨+可复制→L6固化;</text>
+<text x="50" y="1101" font-size="10" fill="#085041" font-weight="400" text-anchor="start">涨因竞对断货→抓溢出+设停止点</text>
+<text x="50" y="1116" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]大幅上涨的完整动作链 = 12步标杆SOP:</text>
+<text x="50" y="1131" font-size="10" fill="#085041" font-weight="400" text-anchor="start">开手动(订单量&gt;5)→出价(持平或略高于竞品</text>
+<text x="50" y="1146" font-size="10" fill="#085041" font-weight="400" text-anchor="start">CPC且≤后台建议竞价)→手动广泛→按词流量</text>
+<text x="50" y="1161" font-size="10" fill="#085041" font-weight="400" text-anchor="start">分预算→标记观察一周 (数据见 E11)</text>
+<line x1="260.0" y1="1172" x2="260.0" y2="1184" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="260.0,1187.0 345.0,1204 260.0,1221.0 175.0,1204" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="260.0" y="1207.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="260.0" y1="1221" x2="260.0" y2="1230" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="260.0,1230 150,1230 150,1242" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="260.0,1230 150,1230 150,1242" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="260.0,1230 369,1230 369,1242" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="260.0,1230 369,1230 369,1242" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="202.0" y="1226" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="304.0" y="1226" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="48" y="1244" width="205" height="132" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="56" y="1259" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="56" y="1275" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">固化: 该归因→动作模板</text>
+<text x="56" y="1290" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">回填词库/阈值→L0</text>
+<text x="56" y="1305" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">[v5]有效性判定: 订单量上涨 且 ACOS</text>
+<text x="56" y="1320" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">在 ±20% 平衡区间内 → 判定有效, 闭环</text>
+<text x="56" y="1335" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">(取数: 产品表现 + SP广告)</text>
+<text x="56" y="1350" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">[v5]验证成立→同类ASIN(业务侧上千个)</text>
+<text x="56" y="1365" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">批量套用同一路径, 再观测7天</text>
+<rect x="267" y="1244" width="205" height="117" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="275" y="1259" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="275" y="1275" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">换策略: 降价→否词→换匹配</text>
+<text x="275" y="1290" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">修阈值±15%→±12% →回④</text>
+<text x="275" y="1305" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">[v5]阈值按人分别标定并标注姓名,</text>
+<text x="275" y="1320" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">不全员一刀切; 先个人SOP验证再推广</text>
+<text x="275" y="1335" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">[v5]批量套用后出现新情况→走下一个</text>
+<text x="275" y="1350" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">方案分支(每个方案都是一个循环) →回④</text>
+<rect x="40" y="1404" width="440" height="28" rx="8" fill="#185FA5" stroke="#185FA5" stroke-width="1"/>
+<text x="52" y="1422" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E2 销量连续下降 [v5排查序]</text>
+<line x1="260.0" y1="1432" x2="260.0" y2="1444" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="1446" width="440" height="87" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="50" y="1461" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="50" y="1477" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">滚动7天逐日单调下滑</text>
+<text x="50" y="1492" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">(10→8→6→4→3); 非单调不计</text>
+<text x="50" y="1507" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]下降是最难的事件: 因素特别多,</text>
+<text x="50" y="1522" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">每一个都要分析</text>
+<line x1="260.0" y1="1533" x2="260.0" y2="1545" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="1547" width="440" height="57" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="50" y="1562" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="50" y="1578" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">满一周即判, 不等百分比阈值</text>
+<text x="50" y="1593" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]老品观察周期 = 7天为一个维度</text>
+<line x1="260.0" y1="1604" x2="260.0" y2="1616" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="1618" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="50" y="1633" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="50" y="1649" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L2警告; 观望超2周无回暖</text>
+<text x="50" y="1664" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ L3评估转清货</text>
+<line x1="260.0" y1="1675" x2="260.0" y2="1687" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="1689" width="440" height="147" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="50" y="1704" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="50" y="1720" font-size="10" fill="#633806" font-weight="400" text-anchor="start">外: 市场整体走低?(竞对也不出单?)</text>
+<text x="50" y="1735" font-size="10" fill="#633806" font-weight="400" text-anchor="start">内: 广告/价格/链接/review掉分</text>
+<text x="50" y="1750" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]排查顺序(固定不跳步):</text>
+<text x="50" y="1765" font-size="10" fill="#633806" font-weight="400" text-anchor="start">先查广告 → 再查外部销量 →</text>
+<text x="50" y="1780" font-size="10" fill="#633806" font-weight="400" text-anchor="start">再查售价对比</text>
+<text x="50" y="1795" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]外部销量取数: 卖家精灵(该词下</text>
+<text x="50" y="1810" font-size="10" fill="#633806" font-weight="400" text-anchor="start">竞品近期销量及波动) / 商品池直接竞品</text>
+<text x="50" y="1825" font-size="10" fill="#633806" font-weight="400" text-anchor="start">(价格·规格·排名横向对比)</text>
+<line x1="260.0" y1="1836" x2="260.0" y2="1848" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="260.0,1851.0 345.0,1868 260.0,1885.0 175.0,1868" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="260.0" y="1871.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="345.0" y1="1868" x2="353.0" y2="1868" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="355.0" y="1857" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="416.0" y="1871.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="260.0" y1="1885" x2="260.0" y2="1895" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="268.0" y="1889" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="40" y="1897" width="440" height="57" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="50" y="1912" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="50" y="1928" font-size="10" fill="#085041" font-weight="400" text-anchor="start">全市场无需求→S7观望不硬拉;</text>
+<text x="50" y="1943" font-size="10" fill="#085041" font-weight="400" text-anchor="start">仅我方→S3调价刺激+S1微调</text>
+<line x1="260.0" y1="1954" x2="260.0" y2="1966" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="260.0,1969.0 345.0,1986 260.0,2003.0 175.0,1986" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="260.0" y="1989.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="260.0" y1="2003" x2="260.0" y2="2012" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="260.0,2012 150,2012 150,2024" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="260.0,2012 150,2012 150,2024" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="260.0,2012 369,2012 369,2024" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="260.0,2012 369,2012 369,2024" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="202.0" y="2008" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="304.0" y="2008" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="48" y="2026" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="56" y="2041" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="56" y="2057" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">固化: 市场型衰退不硬拉规则</text>
+<rect x="267" y="2026" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="275" y="2041" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="275" y="2057" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">观望误判→延长观测窗;</text>
+<text x="275" y="2072" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">调价无效→转清货评估 →回④</text>
+<rect x="40" y="2111" width="440" height="28" rx="8" fill="#185FA5" stroke="#185FA5" stroke-width="1"/>
+<text x="52" y="2129" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E12 新品销量触发 [v4改][v5定义]</text>
+<line x1="260.0" y1="2139" x2="260.0" y2="2151" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="2153" width="440" height="87" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="50" y="2168" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="50" y="2184" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">到货满14天日销&lt;1 / 满30天未破10单</text>
+<text x="50" y="2199" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">(review不作核心判据, 可不要)</text>
+<text x="50" y="2214" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]新品定义: FBA到仓时间 ≤180天;</text>
+<text x="50" y="2229" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">老品 = FBA到仓 &gt;180天</text>
+<line x1="260.0" y1="2240" x2="260.0" y2="2252" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="2254" width="440" height="102" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="50" y="2269" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="50" y="2285" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">到货满14/30天里程碑点判定</text>
+<text x="50" y="2300" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">(口径: 到货日, 非上架日)</text>
+<text x="50" y="2315" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]观察周期: 老品7天为一个维度;</text>
+<text x="50" y="2330" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">新品周期更短(会上提到3天,</text>
+<text x="50" y="2345" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[缺口]未定论待确认) → 本轮先做老品</text>
+<line x1="260.0" y1="2356" x2="260.0" y2="2368" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="2370" width="440" height="72" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="50" y="2385" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="50" y="2401" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L2警告; 满45天零突破</text>
+<text x="50" y="2416" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ L3评估放弃/换站点</text>
+<text x="50" y="2431" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">[v5][缺口]新品“异常”如何定义 = 未决</text>
+<line x1="260.0" y1="2442" x2="260.0" y2="2454" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="40" y="2456" width="440" height="87" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="50" y="2471" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="50" y="2487" font-size="10" fill="#633806" font-weight="400" text-anchor="start">内: 埋词不准·意图不匹配·价高·广告未起</text>
+<text x="50" y="2502" font-size="10" fill="#633806" font-weight="400" text-anchor="start">外: 类目冷启动季节错位</text>
+<text x="50" y="2517" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]埋词/词品匹配度取数: L0词库8层</text>
+<text x="50" y="2532" font-size="10" fill="#633806" font-weight="400" text-anchor="start">(见底部附链2) × SP搜索词报告</text>
+<line x1="260.0" y1="2543" x2="260.0" y2="2555" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="260.0,2558.0 345.0,2575 260.0,2592.0 175.0,2575" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="260.0" y="2578.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="345.0" y1="2575" x2="353.0" y2="2575" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="355.0" y="2564" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="416.0" y="2578.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="260.0" y1="2592" x2="260.0" y2="2602" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="268.0" y="2596" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="40" y="2604" width="440" height="57" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="50" y="2619" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="50" y="2635" font-size="10" fill="#085041" font-weight="400" text-anchor="start">先修链接与价格再谈加广告;</text>
+<text x="50" y="2650" font-size="10" fill="#085041" font-weight="400" text-anchor="start">词不匹配→重做埋词; 禁止堆预算</text>
+<line x1="260.0" y1="2661" x2="260.0" y2="2673" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="260.0,2676.0 345.0,2693 260.0,2710.0 175.0,2693" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="260.0" y="2696.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="260.0" y1="2710" x2="260.0" y2="2719" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="260.0,2719 150,2719 150,2731" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="260.0,2719 150,2719 150,2731" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="260.0,2719 369,2719 369,2731" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="260.0,2719 369,2719 369,2731" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="202.0" y="2715" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="304.0" y="2715" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="48" y="2733" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="56" y="2748" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="56" y="2764" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">修好链接→转E11里程碑(见E12→E11边)</text>
+<rect x="267" y="2733" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="275" y="2748" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="275" y="2764" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">换主图/换价/换词 三选一轮测</text>
+<text x="275" y="2779" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">→回④</text>
+<rect x="540" y="322" width="440" height="28" rx="8" fill="#534AB7" stroke="#534AB7" stroke-width="1"/>
+<text x="552" y="340" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E3 ACoS / TACoS 越线</text>
+<line x1="760.0" y1="350" x2="760.0" y2="362" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="364" width="440" height="132" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="550" y="379" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="550" y="395" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">老品&gt;25%/&gt;7%; 抢量&gt;40%/&gt;20%;</text>
+<text x="550" y="410" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">新品首月&gt;50%/&gt;25%; 保底25%/7;</text>
+<text x="550" y="425" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">参考带30%±5%(小马口径)</text>
+<text x="550" y="440" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]“ACOS超上下限”= 独立碎片事件,</text>
+<text x="550" y="455" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">不并入销量波动</text>
+<text x="550" y="470" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]反向也用作有效性判据: ACOS 落在</text>
+<text x="550" y="485" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">±20% 平衡区间内 = 本次操作有效</text>
+<line x1="760.0" y1="496" x2="760.0" y2="508" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="510" width="440" height="87" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="550" y="525" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="550" y="541" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">整体ACoS先触发→下钻单组;</text>
+<text x="550" y="556" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">单组畸高也判异常</text>
+<text x="550" y="571" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5][缺口]取值口径待确认: 当日触发值</text>
+<text x="550" y="586" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">还是周期平均值(观察时间线一并定义)</text>
+<line x1="760.0" y1="597" x2="760.0" y2="609" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="611" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="550" y="626" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="550" y="642" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L2警告; 单组ACoS&gt;整体2倍</text>
+<text x="550" y="657" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ L3直接暂停该组</text>
+<line x1="760.0" y1="668" x2="760.0" y2="680" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="682" width="440" height="87" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="550" y="697" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="550" y="713" font-size="10" fill="#633806" font-weight="400" text-anchor="start">CPC虚高·转化拖累(链接/价格)·烧泛词</text>
+<text x="550" y="728" font-size="10" fill="#633806" font-weight="400" text-anchor="start">预算错配(自动吃太多)·广告位溢价</text>
+<text x="550" y="743" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]取数: SP广告(产品表现) + ERP;</text>
+<text x="550" y="758" font-size="10" fill="#633806" font-weight="400" text-anchor="start">一天拉一次, 当日触发即打标</text>
+<line x1="760.0" y1="769" x2="760.0" y2="781" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="760.0,784.0 845.0,801 760.0,818.0 675.0,801" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="760.0" y="804.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="845.0" y1="801" x2="853.0" y2="801" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="855.0" y="790" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="916.0" y="804.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="760.0" y1="818" x2="760.0" y2="828" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="768.0" y="822" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="540" y="830" width="440" height="57" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="550" y="845" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="550" y="861" font-size="10" fill="#085041" font-weight="400" text-anchor="start">S1控费序: 降CPC→否词→收匹配→降预算</text>
+<text x="550" y="876" font-size="10" fill="#085041" font-weight="400" text-anchor="start">(先动价再动量); 季节窗反执行S2</text>
+<line x1="760.0" y1="887" x2="760.0" y2="899" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="760.0,902.0 845.0,919 760.0,936.0 675.0,919" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="760.0" y="922.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="760.0" y1="936" x2="760.0" y2="945" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="760.0,945 650,945 650,957" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="760.0,945 650,945 650,957" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="760.0,945 869,945 869,957" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="760.0,945 869,945 869,957" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="702.0" y="941" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="804.0" y="941" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="548" y="959" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="556" y="974" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="556" y="990" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">固化该控费顺序参数</text>
+<rect x="767" y="959" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="775" y="974" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="775" y="990" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">控费无效→下钻单组/广告位再归因;</text>
+<text x="775" y="1005" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">销量崩→回退一步 →回④</text>
+<rect x="540" y="1044" width="440" height="28" rx="8" fill="#534AB7" stroke="#534AB7" stroke-width="1"/>
+<text x="552" y="1062" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E4 转化率过低 (CVR过低) [v5按人]</text>
+<line x1="760.0" y1="1072" x2="760.0" y2="1084" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="1086" width="440" height="102" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="550" y="1101" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="550" y="1117" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">CVR &lt; 10%</text>
+<text x="550" y="1132" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]阈值按人分别标定并标注姓名:</text>
+<text x="550" y="1147" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">燕如 10% / 另一位运营 7%</text>
+<text x="550" y="1162" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">(录音转写为“业主”, 姓名待确认)</text>
+<text x="550" y="1177" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]“CVR过低”= 独立碎片事件</text>
+<line x1="760.0" y1="1188" x2="760.0" y2="1200" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="1202" width="440" height="102" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="550" y="1217" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="550" y="1233" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">累计点击达量即判</text>
+<text x="550" y="1248" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]基数小则率波动大、基数大则率波动小</text>
+<text x="550" y="1263" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">→ 必须配“老品梯队 + 滚动30天月销基数”</text>
+<text x="550" y="1278" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">双维度, 再对比近7天滚动值算浮动</text>
+<text x="550" y="1293" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5][缺口]当日值 vs 周期平均值 待确认</text>
+<line x1="760.0" y1="1304" x2="760.0" y2="1316" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="1318" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="550" y="1333" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="550" y="1349" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L2警告; 整改后仍&lt;10%</text>
+<text x="550" y="1364" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ 该词进否词库(L1记录)</text>
+<line x1="760.0" y1="1375" x2="760.0" y2="1387" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="540" y="1389" width="440" height="87" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="550" y="1404" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="550" y="1420" font-size="10" fill="#633806" font-weight="400" text-anchor="start">①价格不竞争(首查) ②文案意图不匹配</text>
+<text x="550" y="1435" font-size="10" fill="#633806" font-weight="400" text-anchor="start">③主图/review不足 ④词品错配</text>
+<text x="550" y="1450" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]取数: SP广告(CVR) + 产品表现;</text>
+<text x="550" y="1465" font-size="10" fill="#633806" font-weight="400" text-anchor="start">价格对比取商品池直接竞品</text>
+<line x1="760.0" y1="1476" x2="760.0" y2="1488" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="760.0,1491.0 845.0,1508 760.0,1525.0 675.0,1508" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="760.0" y="1511.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="845.0" y1="1508" x2="853.0" y2="1508" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="855.0" y="1497" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="916.0" y="1511.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="760.0" y1="1525" x2="760.0" y2="1535" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="768.0" y="1529" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="540" y="1537" width="440" height="57" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="550" y="1552" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="550" y="1568" font-size="10" fill="#085041" font-weight="400" text-anchor="start">降预算/降出价止血→链接整改;</text>
+<text x="550" y="1583" font-size="10" fill="#085041" font-weight="400" text-anchor="start">整改前不继续加投(否则白投)</text>
+<line x1="760.0" y1="1594" x2="760.0" y2="1606" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="760.0,1609.0 845.0,1626 760.0,1643.0 675.0,1626" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="760.0" y="1629.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="760.0" y1="1643" x2="760.0" y2="1652" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="760.0,1652 650,1652 650,1664" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="760.0,1652 650,1652 650,1664" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="760.0,1652 869,1652 869,1664" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="760.0,1652 869,1652 869,1664" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="702.0" y="1648" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="804.0" y="1648" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="548" y="1666" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="556" y="1681" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="556" y="1697" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">固化: 先修链接再加投规则</text>
+<rect x="767" y="1666" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="775" y="1681" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="775" y="1697" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">整改无效→该词否词;</text>
+<text x="775" y="1712" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">链接重做 →回④</text>
+<rect x="1040" y="322" width="440" height="28" rx="8" fill="#534AB7" stroke="#534AB7" stroke-width="1"/>
+<text x="1052" y="340" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E5 高点击零单 [v5按人]</text>
+<line x1="1260.0" y1="350" x2="1260.0" y2="362" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="364" width="440" height="102" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="1050" y="379" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="1050" y="395" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">点击密集(如30次/天);</text>
+<text x="1050" y="410" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">累计点击达阈仍0单</text>
+<text x="1050" y="425" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]阈值按人标定: 小马 10次 /</text>
+<text x="1050" y="440" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">燕如 5次</text>
+<text x="1050" y="455" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]“高点击0单”= 独立碎片事件</text>
+<line x1="1260.0" y1="466" x2="1260.0" y2="478" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="480" width="440" height="42" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="1050" y="495" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="1050" y="511" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">时间闸压缩2-3天, 不等满一周</text>
+<line x1="1260.0" y1="522" x2="1260.0" y2="534" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="536" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="1050" y="551" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="1050" y="567" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L2警告(2-3天即报); 同词2次触发</text>
+<text x="1050" y="582" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ 永久否词(L3记录)</text>
+<line x1="1260.0" y1="593" x2="1260.0" y2="605" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="607" width="440" height="87" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="1050" y="622" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="1050" y="638" font-size="10" fill="#633806" font-weight="400" text-anchor="start">词相关性差 · 落地页承接失败</text>
+<text x="1050" y="653" font-size="10" fill="#633806" font-weight="400" text-anchor="start">· 出价买到无效流量</text>
+<text x="1050" y="668" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]取数: SP广告·搜索词报告</text>
+<text x="1050" y="683" font-size="10" fill="#633806" font-weight="400" text-anchor="start">(点击/订单量按词看)</text>
+<line x1="1260.0" y1="694" x2="1260.0" y2="706" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1260.0,709.0 1345.0,726 1260.0,743.0 1175.0,726" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1260.0" y="729.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="1345.0" y1="726" x2="1353.0" y2="726" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1355.0" y="715" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1416.0" y="729.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="1260.0" y1="743" x2="1260.0" y2="753" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="1268.0" y="747" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="1040" y="755" width="440" height="57" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="1050" y="770" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="1050" y="786" font-size="10" fill="#085041" font-weight="400" text-anchor="start">立即否词 或 转精准匹配重测;</text>
+<text x="1050" y="801" font-size="10" fill="#085041" font-weight="400" text-anchor="start">换匹配仍无转化=词不合适</text>
+<line x1="1260.0" y1="812" x2="1260.0" y2="824" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1260.0,827.0 1345.0,844 1260.0,861.0 1175.0,844" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1260.0" y="847.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="1260.0" y1="861" x2="1260.0" y2="870" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="1260.0,870 1150,870 1150,882" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1260.0,870 1150,870 1150,882" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="1260.0,870 1369,870 1369,882" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1260.0,870 1369,870 1369,882" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="1202.0" y="866" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="1304.0" y="866" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="1048" y="884" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="1056" y="899" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="1056" y="915" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">该词保留并记入词库</text>
+<rect x="1267" y="884" width="205" height="42" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1275" y="899" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="1275" y="915" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">永久否词 + 落地页复查 →回④</text>
+<rect x="1040" y="954" width="440" height="28" rx="8" fill="#534AB7" stroke="#534AB7" stroke-width="1"/>
+<text x="1052" y="972" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E6 预算不足 · 独立原子事件 [v5]</text>
+<line x1="1260.0" y1="982" x2="1260.0" y2="994" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="996" width="440" height="132" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="1050" y="1011" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="1050" y="1027" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]独立事件, 不并入“销量波动”:</text>
+<text x="1050" y="1042" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">预算可能破了但销量没涨, 也可能销量</text>
+<text x="1050" y="1057" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">涨了但预算没破 → 必须拆开各自触发</text>
+<text x="1050" y="1072" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">预算提前跑完(错失流量) /</text>
+<text x="1050" y="1087" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">连续N天消耗不完(投放不足)</text>
+<text x="1050" y="1102" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]实例: 日预算3已被点到4、预算打满</text>
+<text x="1050" y="1117" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">≠ 销量波动事件</text>
+<line x1="1260.0" y1="1128" x2="1260.0" y2="1140" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="1142" width="440" height="117" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="1050" y="1157" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="1050" y="1173" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">3天滚动判定</text>
+<text x="1050" y="1188" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]预算异常 = 简单性问题;</text>
+<text x="1050" y="1203" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">销量波动 = 复合型问题(不可混判)</text>
+<text x="1050" y="1218" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]原则: 主干道上出现的每一个分支,</text>
+<text x="1050" y="1233" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">都要单独做成一套SOP(“很多小问题没被</text>
+<text x="1050" y="1248" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">照顾到, 才导致东西慢慢变差”)</text>
+<line x1="1260.0" y1="1259" x2="1260.0" y2="1271" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="1273" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="1050" y="1288" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="1050" y="1304" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L1提示; 预算上调&gt;50%</text>
+<text x="1050" y="1319" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ 升级人工确认(闸1)</text>
+<line x1="1260.0" y1="1330" x2="1260.0" y2="1342" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="1344" width="440" height="87" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="1050" y="1359" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="1050" y="1375" font-size="10" fill="#633806" font-weight="400" text-anchor="start">跑完: 需求真上行vs CPC虚高吃光</text>
+<text x="1050" y="1390" font-size="10" fill="#633806" font-weight="400" text-anchor="start">消耗不完: 出价低/词窄/无曝光</text>
+<text x="1050" y="1405" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]取数: SP广告(预算消耗/CPC) +</text>
+<text x="1050" y="1420" font-size="10" fill="#633806" font-weight="400" text-anchor="start">ERP销量; 一天拉一次</text>
+<line x1="1260.0" y1="1431" x2="1260.0" y2="1443" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1260.0,1446.0 1345.0,1463 1260.0,1480.0 1175.0,1463" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1260.0" y="1466.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="1345.0" y1="1463" x2="1353.0" y2="1463" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1355.0" y="1452" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1416.0" y="1466.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="1260.0" y1="1480" x2="1260.0" y2="1490" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="1268.0" y="1484" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="1040" y="1492" width="440" height="87" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="1050" y="1507" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="1050" y="1523" font-size="10" fill="#085041" font-weight="400" text-anchor="start">转化涨+不足→加预算; 涨+有余→提CPC;</text>
+<text x="1050" y="1538" font-size="10" fill="#085041" font-weight="400" text-anchor="start">消耗不完+无曝光→提价0.2-0.3探</text>
+<text x="1050" y="1553" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]预算分配口径: 按词的订单量/流量</text>
+<text x="1050" y="1568" font-size="10" fill="#085041" font-weight="400" text-anchor="start">大小, 流量大的多给(SP搜索词报告)</text>
+<line x1="1260.0" y1="1579" x2="1260.0" y2="1591" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1260.0,1594.0 1345.0,1611 1260.0,1628.0 1175.0,1611" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1260.0" y="1614.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="1260.0" y1="1628" x2="1260.0" y2="1637" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="1260.0,1637 1150,1637 1150,1649" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1260.0,1637 1150,1637 1150,1649" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="1260.0,1637 1369,1637 1369,1649" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1260.0,1637 1369,1637 1369,1649" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="1202.0" y="1633" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="1304.0" y="1633" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="1048" y="1651" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="1056" y="1666" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="1056" y="1682" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">记录该品预算/CPC基线</text>
+<rect x="1267" y="1651" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1275" y="1666" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="1275" y="1682" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">探价仍无曝光→回查词库/链接</text>
+<text x="1275" y="1697" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">→回④</text>
+<rect x="1040" y="1736" width="440" height="28" rx="8" fill="#534AB7" stroke="#534AB7" stroke-width="1"/>
+<text x="1052" y="1754" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E11 新品里程碑 [新增][v5开手动数据]</text>
+<line x1="1260.0" y1="1764" x2="1260.0" y2="1776" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="1778" width="440" height="87" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="1050" y="1793" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="1050" y="1809" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">上架即开自动; 满5-7天取出单词;</text>
+<text x="1050" y="1824" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">出单词×预埋词匹配成功</text>
+<text x="1050" y="1839" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]开手动的量化条件: 自动广告跑出</text>
+<text x="1050" y="1854" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">的词 订单量 &gt; 5 即可开手动</text>
+<line x1="1260.0" y1="1865" x2="1260.0" y2="1877" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="1879" width="440" height="57" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="1050" y="1894" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="1050" y="1910" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">一周(或5天)</text>
+<text x="1050" y="1925" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]老品7天为一个维度(新品更短待定)</text>
+<line x1="1260.0" y1="1936" x2="1260.0" y2="1948" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="1950" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="1050" y="1965" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="1050" y="1981" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L1提示; 7天无出单词</text>
+<text x="1050" y="1996" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ L2回查埋词与链接</text>
+<line x1="1260.0" y1="2007" x2="1260.0" y2="2019" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1040" y="2021" width="440" height="72" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="1050" y="2036" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="1050" y="2052" font-size="10" fill="#633806" font-weight="400" text-anchor="start">有无出单词 · 与预埋词库重合度</text>
+<text x="1050" y="2067" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]重合度算法: 候选ASIN流量词中</text>
+<text x="1050" y="2082" font-size="10" fill="#633806" font-weight="400" text-anchor="start">重合度&gt;50% = 核心关键词(见附链2)</text>
+<line x1="1260.0" y1="2093" x2="1260.0" y2="2105" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1260.0,2108.0 1345.0,2125 1260.0,2142.0 1175.0,2125" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1260.0" y="2128.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="1345.0" y1="2125" x2="1353.0" y2="2125" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1355.0" y="2114" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1416.0" y="2128.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="1260.0" y1="2142" x2="1260.0" y2="2152" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="1268.0" y="2146" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="1040" y="2154" width="440" height="177" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="1050" y="2169" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="1050" y="2185" font-size="10" fill="#085041" font-weight="400" text-anchor="start">开手动精准: 出价=略高于自动实际CPC、</text>
+<text x="1050" y="2200" font-size="10" fill="#085041" font-weight="400" text-anchor="start">略低于建议价(0.5/0.3→开0.35)</text>
+<text x="1050" y="2215" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]成熟出价区间(标杆SOP口径):</text>
+<text x="1050" y="2230" font-size="10" fill="#085041" font-weight="400" text-anchor="start">持平或略高于竞品CPC, 且不超过后台</text>
+<text x="1050" y="2245" font-size="10" fill="#085041" font-weight="400" text-anchor="start">建议竞价(例: 竞品0.5/建议0.8→定0.5附近)</text>
+<text x="1050" y="2260" font-size="10" fill="#085041" font-weight="400" text-anchor="start">= 运营的感官标准, 也是容错率所在</text>
+<text x="1050" y="2275" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]取数: 卖家精灵推荐价 +</text>
+<text x="1050" y="2290" font-size="10" fill="#085041" font-weight="400" text-anchor="start">亚马逊后台建议定价</text>
+<text x="1050" y="2305" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]匹配方式: 手动 广泛</text>
+<text x="1050" y="2320" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]预算: 按词的订单量/流量大小分配</text>
+<line x1="1260.0" y1="2331" x2="1260.0" y2="2343" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1260.0,2346.0 1345.0,2363 1260.0,2380.0 1175.0,2363" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1260.0" y="2366.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="1260.0" y1="2380" x2="1260.0" y2="2389" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="1260.0,2389 1150,2389 1150,2401" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1260.0,2389 1150,2389 1150,2401" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="1260.0,2389 1369,2389 1369,2401" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1260.0,2389 1369,2389 1369,2401" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="1202.0" y="2385" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="1304.0" y="2385" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="1048" y="2403" width="205" height="87" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="1056" y="2418" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="1056" y="2434" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">进入组扩展: 广泛→词组→精准逐个试</text>
+<text x="1056" y="2449" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">[v5]标记该ASIN, 观察一周</text>
+<text x="1056" y="2464" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">(有效性判定见 E1.fix: 订单量↑且</text>
+<text x="1056" y="2479" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">ACOS在±20%平衡区间)</text>
+<rect x="1267" y="2403" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1275" y="2418" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="1275" y="2434" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">调价至建议价重测; 仍无效回自动组</text>
+<text x="1275" y="2449" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">→回④</text>
+<rect x="1540" y="322" width="440" height="28" rx="8" fill="#D85A30" stroke="#D85A30" stroke-width="1"/>
+<text x="1552" y="340" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E8 价格异常 [新增][v5取数]</text>
+<line x1="1760.0" y1="350" x2="1760.0" y2="362" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="364" width="440" height="87" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="1550" y="379" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="1550" y="395" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">BuyBox丢失 / 竞对价差拉开</text>
+<text x="1550" y="410" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">(3.99 vs 6.99) / 毛利破保本线</text>
+<text x="1550" y="425" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]“售价对比”是 E2 销量下降排查的</text>
+<text x="1550" y="440" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">第三顺位, 数据同源</text>
+<line x1="1760.0" y1="451" x2="1760.0" y2="463" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="465" width="440" height="42" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="1550" y="480" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="1550" y="496" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">BuyBox丢失即时预警; 毛利按日核</text>
+<line x1="1760.0" y1="507" x2="1760.0" y2="519" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="521" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="1550" y="536" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="1550" y="552" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L3紧急: 破保本价或BuyBox丢&gt;24h</text>
+<text x="1550" y="567" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ 立即人工; 其余L2</text>
+<line x1="1760.0" y1="578" x2="1760.0" y2="590" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="592" width="440" height="102" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="1550" y="607" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="1550" y="623" font-size="10" fill="#633806" font-weight="400" text-anchor="start">竞对恶意压价·成本上涨·促销错配</text>
+<text x="1550" y="638" font-size="10" fill="#633806" font-weight="400" text-anchor="start">·汇率与平台费用变化</text>
+<text x="1550" y="653" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]横向对比取数: 商品池“直接竞品”</text>
+<text x="1550" y="668" font-size="10" fill="#633806" font-weight="400" text-anchor="start">(相似度100%)的价格/规格/排名 +</text>
+<text x="1550" y="683" font-size="10" fill="#633806" font-weight="400" text-anchor="start">“规格词”入库字段(材质·尺寸·容量)</text>
+<line x1="1760.0" y1="694" x2="1760.0" y2="706" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1760.0,709.0 1845.0,726 1760.0,743.0 1675.0,726" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1760.0" y="729.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="1845.0" y1="726" x2="1853.0" y2="726" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1855.0" y="715" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1916.0" y="729.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="1760.0" y1="743" x2="1760.0" y2="753" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="1768.0" y="747" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="1540" y="755" width="440" height="57" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="1550" y="770" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="1550" y="786" font-size="10" fill="#085041" font-weight="400" text-anchor="start">新品前10单可亏本→有权重后调回利润价;</text>
+<text x="1550" y="801" font-size="10" fill="#085041" font-weight="400" text-anchor="start">成长期守20%利润线; 破保本→人工</text>
+<line x1="1760.0" y1="812" x2="1760.0" y2="824" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1760.0,827.0 1845.0,844 1760.0,861.0 1675.0,844" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1760.0" y="847.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="1760.0" y1="861" x2="1760.0" y2="870" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="1760.0,870 1650,870 1650,882" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1760.0,870 1650,870 1650,882" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="1760.0,870 1869,870 1869,882" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1760.0,870 1869,870 1869,882" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="1702.0" y="866" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="1804.0" y="866" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="1548" y="884" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="1556" y="899" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="1556" y="915" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">记录该品价格锚点(Top级+市场)</text>
+<rect x="1767" y="884" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1775" y="899" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="1775" y="915" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">回调无效→重估利润线与锚点;</text>
+<text x="1775" y="930" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">亏本超10单未起量→止损 →回④</text>
+<rect x="1540" y="969" width="440" height="28" rx="8" fill="#D85A30" stroke="#D85A30" stroke-width="1"/>
+<text x="1552" y="987" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E9 竞对动作 · 商品池 [v5判定标准]</text>
+<line x1="1760.0" y1="997" x2="1760.0" y2="1009" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="1011" width="440" height="192" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="1550" y="1026" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="1550" y="1042" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">新竞对进场 / Top级调价 / 周边排名</text>
+<text x="1550" y="1057" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">上冲(排30盯50) / 竞对断货</text>
+<text x="1550" y="1072" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]商品池三类竞品判定(初版待验证):</text>
+<text x="1550" y="1087" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">① 直接竞品(绝对竞品)= 相似度100%,</text>
+<text x="1550" y="1102" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">产品名/参数/材质/外观完全一致</text>
+<text x="1550" y="1117" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">② 替代竞品= 外观相似≥85% + 同产品名</text>
+<text x="1550" y="1132" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">同购买人群, 允许尺寸/数量/材质不同,</text>
+<text x="1550" y="1147" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">小类排名在我前后约±10~20名(浮动约50%)</text>
+<text x="1550" y="1162" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">③ 品类标杆= 小类 BSR 第一名</text>
+<text x="1550" y="1177" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5][缺口]以上为“拍脑袋”初版口径,</text>
+<text x="1550" y="1192" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">需用真实ASIN验证</text>
+<line x1="1760.0" y1="1203" x2="1760.0" y2="1215" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="1217" width="440" height="162" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="1550" y="1232" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="1550" y="1248" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">持续滚动抓取, 优先上架时间短的</text>
+<text x="1550" y="1263" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]竞品ASIN的在线情况可全量抓取</text>
+<text x="1550" y="1278" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">(思路类似1688全量在线商品抓取);</text>
+<text x="1550" y="1293" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">先把在线情况抓出来, 才知道有哪些</text>
+<text x="1550" y="1308" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">维度可分析</text>
+<text x="1550" y="1323" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]入口改造: 人工填写 → 系统自动推荐</text>
+<text x="1550" y="1338" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">+ 人工确认(原人工填写实际数据极少)</text>
+<text x="1550" y="1353" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]第一版哪怕只验证出1个直接竞品</text>
+<text x="1550" y="1368" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">也算成功</text>
+<line x1="1760.0" y1="1379" x2="1760.0" y2="1391" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="1393" width="440" height="42" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="1550" y="1408" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="1550" y="1424" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L2警告; 达抢量停止点即收(L1)</text>
+<line x1="1760.0" y1="1435" x2="1760.0" y2="1447" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1540" y="1449" width="440" height="162" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="1550" y="1464" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="1550" y="1480" font-size="10" fill="#633806" font-weight="400" text-anchor="start">对方长期压价vs短期清货? 需求仍在?</text>
+<text x="1550" y="1495" font-size="10" fill="#633806" font-weight="400" text-anchor="start">我方能否承接溢出?</text>
+<text x="1550" y="1510" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]三类竞品分工(都是我们要的):</text>
+<text x="1550" y="1525" font-size="10" fill="#633806" font-weight="400" text-anchor="start">直接竞品→价格/规格/排名横向对比 +</text>
+<text x="1550" y="1540" font-size="10" fill="#633806" font-weight="400" text-anchor="start">断货预警; 替代竞品→排名挤压分析、</text>
+<text x="1550" y="1555" font-size="10" fill="#633806" font-weight="400" text-anchor="start">流量争夺; 品类标杆→大盘趋势、季节性、</text>
+<text x="1550" y="1570" font-size="10" fill="#633806" font-weight="400" text-anchor="start">环比判断(接E10)</text>
+<text x="1550" y="1585" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]典型场景: 我方销量↑但广告大盘没涨</text>
+<text x="1550" y="1600" font-size="10" fill="#633806" font-weight="400" text-anchor="start">→ 判断是否竞品/BSR断货</text>
+<line x1="1760.0" y1="1611" x2="1760.0" y2="1623" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1760.0,1626.0 1845.0,1643 1760.0,1660.0 1675.0,1643" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1760.0" y="1646.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="1845.0" y1="1643" x2="1853.0" y2="1643" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1855.0" y="1632" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1916.0" y="1646.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="1760.0" y1="1660" x2="1760.0" y2="1670" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="1768.0" y="1664" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="1540" y="1672" width="440" height="147" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="1550" y="1687" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="1550" y="1703" font-size="10" fill="#085041" font-weight="400" text-anchor="start">S2抢量: 加词+提出价+加预算</text>
+<text x="1550" y="1718" font-size="10" fill="#085041" font-weight="400" text-anchor="start">容忍40/20; 广告打不动→从价格卷; 设停止点</text>
+<text x="1550" y="1733" font-size="10" fill="#085041" font-weight="400" text-anchor="start">(v4改: 加词属L4·S2抢量动作组)</text>
+<text x="1550" y="1748" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]加词的词源 = L0词库“混合需求词”</text>
+<text x="1550" y="1763" font-size="10" fill="#085041" font-weight="400" text-anchor="start">(对该竞品单体流量贡献&gt;30%且对方排名</text>
+<text x="1550" y="1778" font-size="10" fill="#085041" font-weight="400" text-anchor="start">低于我) + “探索词”(见附链2)</text>
+<text x="1550" y="1793" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]确认竞品/BSR断货 → 转E7 判</text>
+<text x="1550" y="1808" font-size="10" fill="#085041" font-weight="400" text-anchor="start">“我的库存够不够冲”(见 E9→E7 边)</text>
+<line x1="1760.0" y1="1819" x2="1760.0" y2="1831" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="1760.0,1834.0 1845.0,1851 1760.0,1868.0 1675.0,1851" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="1760.0" y="1854.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="1760.0" y1="1868" x2="1760.0" y2="1877" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="1760.0,1877 1650,1877 1650,1889" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1760.0,1877 1650,1877 1650,1889" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="1760.0,1877 1869,1877 1869,1889" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1760.0,1877 1869,1877 1869,1889" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="1702.0" y="1873" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="1804.0" y="1873" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="1548" y="1891" width="205" height="57" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="1556" y="1906" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="1556" y="1922" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">固化 该情况→抢量方案 模板进L6</text>
+<text x="1556" y="1937" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">[v5]验证出的竞品ASIN回填商品池</text>
+<rect x="1767" y="1891" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="1775" y="1906" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="1775" y="1922" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">销量没稳住→提前收/改降价组合;</text>
+<text x="1775" y="1937" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">烧钱无果→转S7观望 →回④</text>
+<rect x="2040" y="322" width="440" height="28" rx="8" fill="#0F6E56" stroke="#0F6E56" stroke-width="1"/>
+<text x="2052" y="340" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E7 库存预警 [v4改][v5备货数据]</text>
+<line x1="2260.0" y1="350" x2="2260.0" y2="362" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="364" width="440" height="192" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="2050" y="379" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="2050" y="395" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">断货(缺货): 可售&lt;补货周期(运输+入仓)</text>
+<text x="2050" y="410" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">积压(冗余): 推广后无转化库存滞留</text>
+<text x="2050" y="425" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">水位: 1-2月/首批2月/低动销≥1月[存疑]</text>
+<text x="2050" y="440" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">季节品: 按E10日历倒推 提前备货/到仓/预热</text>
+<text x="2050" y="455" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]备货触发条件 = 三级共振同向上涨</text>
+<text x="2050" y="470" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">+ 符合季节性 → 备货:</text>
+<text x="2050" y="485" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">大势: ABA词搜索量趋势(判整个大类目,</text>
+<text x="2050" y="500" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">如“杯子”→厨房系列)</text>
+<text x="2050" y="515" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">中势: 细分类目BSR(取沉淀2年以上的标杆)</text>
+<text x="2050" y="530" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">小势: 自身ASIN(销量/流量的确定性)</text>
+<text x="2050" y="545" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]三级同向 + 自身也具确定性 → 确定性更高</text>
+<line x1="2260.0" y1="556" x2="2260.0" y2="568" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="570" width="440" height="57" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="2050" y="585" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="2050" y="601" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">按在途周期滚动测算;</text>
+<text x="2050" y="616" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">强季节性剔除另算</text>
+<line x1="2260.0" y1="627" x2="2260.0" y2="639" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="641" width="440" height="72" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="2050" y="656" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="2050" y="672" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L2警告: 冗余积压/缺货 双向同定级</text>
+<text x="2050" y="687" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">(v4改: 不再列L3);</text>
+<text x="2050" y="702" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">可售&lt;补货→闸3冻结令兜底(最高优先)</text>
+<line x1="2260.0" y1="713" x2="2260.0" y2="725" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="727" width="440" height="132" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="2050" y="742" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="2050" y="758" font-size="10" fill="#633806" font-weight="400" text-anchor="start">断货: 销量超预期/物流延误/公式失准</text>
+<text x="2050" y="773" font-size="10" fill="#633806" font-weight="400" text-anchor="start">积压: 需求误判/价无竞争力/链接不行</text>
+<text x="2050" y="788" font-size="10" fill="#633806" font-weight="400" text-anchor="start">季节品: 峰值预判失准/收尾节奏拖后</text>
+<text x="2050" y="803" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]竞品/BSR断货带来的溢出需求, 也在此</text>
+<text x="2050" y="818" font-size="10" fill="#633806" font-weight="400" text-anchor="start">判“我方库存够不够冲”(来自E9)</text>
+<text x="2050" y="833" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]取数: 领星ERP库存/在途 +</text>
+<text x="2050" y="848" font-size="10" fill="#633806" font-weight="400" text-anchor="start">ABA词搜索量 + 细分类目BSR</text>
+<line x1="2260.0" y1="859" x2="2260.0" y2="871" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="2260.0,874.0 2345.0,891 2260.0,908.0 2175.0,891" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="2260.0" y="894.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="2345.0" y1="891" x2="2353.0" y2="891" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2355.0" y="880" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="2416.0" y="894.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="2260.0" y1="908" x2="2260.0" y2="918" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="2268.0" y="912" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="2040" y="920" width="440" height="177" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="2050" y="935" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="2050" y="951" font-size="10" fill="#085041" font-weight="400" text-anchor="start">卖爆→压广告节奏+催补货; 积压→必须</text>
+<text x="2050" y="966" font-size="10" fill="#085041" font-weight="400" text-anchor="start">卖掉: 加推广+降价+必要时清货</text>
+<text x="2050" y="981" font-size="10" fill="#085041" font-weight="400" text-anchor="start">季节品: 提前备货→到仓→预热→预判峰值</text>
+<text x="2050" y="996" font-size="10" fill="#085041" font-weight="400" text-anchor="start">→调价保赚钱→收尾期降价走量</text>
+<text x="2050" y="1011" font-size="10" fill="#085041" font-weight="400" text-anchor="start">底线: 保底平本不滞销(不亏本压货)</text>
+<text x="2050" y="1026" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]备货量算法: 以大盘指数为基准做微调,</text>
+<text x="2050" y="1041" font-size="10" fill="#085041" font-weight="400" text-anchor="start">甚至不调; 目标“不低于去年水平”,</text>
+<text x="2050" y="1056" font-size="10" fill="#085041" font-weight="400" text-anchor="start">除非明确要冲量;</text>
+<text x="2050" y="1071" font-size="10" fill="#085041" font-weight="400" text-anchor="start">大趋势算出的备货量通常小于自身指数</text>
+<text x="2050" y="1086" font-size="10" fill="#085041" font-weight="400" text-anchor="start">算出的 → 取更接近大盘的那个更保险</text>
+<line x1="2260.0" y1="1097" x2="2260.0" y2="1109" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="2260.0,1112.0 2345.0,1129 2260.0,1146.0 2175.0,1129" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="2260.0" y="1132.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="2260.0" y1="1146" x2="2260.0" y2="1155" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="2260.0,1155 2150,1155 2150,1167" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="2260.0,1155 2150,1155 2150,1167" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="2260.0,1155 2369,1155 2369,1167" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="2260.0,1155 2369,1155 2369,1167" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="2202.0" y="1151" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="2304.0" y="1151" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="2048" y="1169" width="205" height="57" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="2056" y="1184" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="2056" y="1200" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">更新该品备货系数</text>
+<text x="2056" y="1215" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">季节品备货/预热日历回填</text>
+<rect x="2267" y="1169" width="205" height="72" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="2275" y="1184" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="2275" y="1200" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">清货仍滞→加深降价/跨站点;</text>
+<text x="2275" y="1215" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">补货仍断→修公式+安全库存;</text>
+<text x="2275" y="1230" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">季节品→修峰值预判 →回④</text>
+<rect x="2040" y="1269" width="440" height="28" rx="8" fill="#0F6E56" stroke="#0F6E56" stroke-width="1"/>
+<text x="2052" y="1287" font-size="11.5" fill="#FFFFFF" font-weight="500" text-anchor="start">E10 季节切换 [新增][v5三级共振]</text>
+<line x1="2260.0" y1="1297" x2="2260.0" y2="1309" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="1311" width="440" height="72" rx="8" fill="#FCEBEB" stroke="#E24B4A" stroke-width="0.8"/>
+<text x="2050" y="1326" font-size="10" fill="#791F1F" font-weight="500" text-anchor="start">触发条件(原因)</text>
+<text x="2050" y="1342" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">进入季节窗口 / 窗口结束</text>
+<text x="2050" y="1357" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">[v5]季节性判定数据: ABA词搜索量趋势(大势)</text>
+<text x="2050" y="1372" font-size="10" fill="#791F1F" font-weight="400" text-anchor="start">+ 细分类目BSR(中势, 取沉淀2年以上标杆)</text>
+<line x1="2260.0" y1="1383" x2="2260.0" y2="1395" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="1397" width="440" height="42" rx="8" fill="#E6F1FB" stroke="#378ADD" stroke-width="0.8"/>
+<text x="2050" y="1412" font-size="10" fill="#0C447C" font-weight="500" text-anchor="start">风控 / 观测窗</text>
+<text x="2050" y="1428" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">按类目季节日历</text>
+<line x1="2260.0" y1="1439" x2="2260.0" y2="1451" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="1453" width="440" height="57" rx="8" fill="#FBEAF0" stroke="#D4537E" stroke-width="0.8"/>
+<text x="2050" y="1468" font-size="10" fill="#72243E" font-weight="500" text-anchor="start">预警 / 升级</text>
+<text x="2050" y="1484" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">L1提示(窗口开关); 结束未收回</text>
+<text x="2050" y="1499" font-size="10" fill="#72243E" font-weight="400" text-anchor="start">→ 系统自动回落25/7</text>
+<line x1="2260.0" y1="1510" x2="2260.0" y2="1522" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2040" y="1524" width="440" height="117" rx="8" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.8"/>
+<text x="2050" y="1539" font-size="10" fill="#633806" font-weight="500" text-anchor="start">归因分析 / 验证</text>
+<text x="2050" y="1555" font-size="10" fill="#633806" font-weight="400" text-anchor="start">窗内需求上行是真实, 不是异常</text>
+<text x="2050" y="1570" font-size="10" fill="#633806" font-weight="400" text-anchor="start">(防 广告没动销量自涨跌 误判)</text>
+<text x="2050" y="1585" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]三级共振里的“大势/中势”归此判,</text>
+<text x="2050" y="1600" font-size="10" fill="#633806" font-weight="400" text-anchor="start">“小势(自身ASIN)”归E1/E7</text>
+<text x="2050" y="1615" font-size="10" fill="#633806" font-weight="400" text-anchor="start">[v5]销量连续上涨要做对决定, 必须引入</text>
+<text x="2050" y="1630" font-size="10" fill="#633806" font-weight="400" text-anchor="start">外部点位: 竞品断货 · 季节性 · 大盘搜索量</text>
+<line x1="2260.0" y1="1641" x2="2260.0" y2="1653" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="2260.0,1656.0 2345.0,1673 2260.0,1690.0 2175.0,1673" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="2260.0" y="1676.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">原因正确? (⑤)</text>
+<line x1="2345.0" y1="1673" x2="2353.0" y2="1673" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2355.0" y="1662" width="122" height="22" rx="6" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="2416.0" y="1676.5" font-size="9.5" fill="#633806" font-weight="500" text-anchor="middle">否·回④换归因</text>
+<line x1="2260.0" y1="1690" x2="2260.0" y2="1700" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<text x="2268.0" y="1694" font-size="9.5" fill="#085041" font-weight="500" text-anchor="start">是</text>
+<rect x="2040" y="1702" width="440" height="87" rx="8" fill="#E1F5EE" stroke="#1D9E75" stroke-width="0.8"/>
+<text x="2050" y="1717" font-size="10" fill="#085041" font-weight="500" text-anchor="start">策略动作</text>
+<text x="2050" y="1733" font-size="10" fill="#085041" font-weight="400" text-anchor="start">窗内: 拉广告占比→提量→放宽40/20→尾控费</text>
+<text x="2050" y="1748" font-size="10" fill="#085041" font-weight="400" text-anchor="start">窗外: 强季节品停补货走清货</text>
+<text x="2050" y="1763" font-size="10" fill="#085041" font-weight="400" text-anchor="start">[v5]窗内同时是备货窗口: 三级同向上涨</text>
+<text x="2050" y="1778" font-size="10" fill="#085041" font-weight="400" text-anchor="start">+符合季节性 → 触发E7备货</text>
+<line x1="2260.0" y1="1789" x2="2260.0" y2="1801" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<polygon points="2260.0,1804.0 2345.0,1821 2260.0,1838.0 2175.0,1821" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+<text x="2260.0" y="1824.5" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="middle">观测有效? (⑦)</text>
+<line x1="2260.0" y1="1838" x2="2260.0" y2="1847" stroke="#5F5E5A" stroke-width="1.2"/>
+<polyline points="2260.0,1847 2150,1847 2150,1859" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="2260.0,1847 2150,1847 2150,1859" fill="none" stroke="#639922" stroke-width="1.2" marker-end="url(#mT)"/>
+<polyline points="2260.0,1847 2369,1847 2369,1859" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="2260.0,1847 2369,1847 2369,1859" fill="none" stroke="#BA7517" stroke-width="1.2" marker-end="url(#mG)"/>
+<text x="2202.0" y="1843" font-size="9.5" fill="#27500A" font-weight="500" text-anchor="start">有效</text>
+<text x="2304.0" y="1843" font-size="9.5" fill="#633806" font-weight="500" text-anchor="start">偏差</text>
+<rect x="2048" y="1861" width="205" height="42" rx="8" fill="#EAF3DE" stroke="#639922" stroke-width="0.8"/>
+<text x="2056" y="1876" font-size="10" fill="#27500A" font-weight="500" text-anchor="start">有效→固化</text>
+<text x="2056" y="1892" font-size="9.5" fill="#27500A" font-weight="400" text-anchor="start">固化类目季节日历与放宽参数</text>
+<rect x="2267" y="1861" width="205" height="57" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8" stroke-dasharray="4 3"/>
+<text x="2275" y="1876" font-size="10" fill="#633806" font-weight="500" text-anchor="start">偏差→迭代</text>
+<text x="2275" y="1892" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">日历偏移修正; 放宽过度→提前收回</text>
+<text x="2275" y="1907" font-size="9.5" fill="#633806" font-weight="400" text-anchor="start">→回④</text>
+<polyline points="480,1113.5 490,1113.5 490,2800 1520,2800 1520,1745.5 1538,1745.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="480,1113.5 490,1113.5 490,2800 1520,2800 1520,1745.5 1538,1745.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<rect x="849.865" y="2791" width="170.27" height="18" rx="6" fill="#FFFFFF" stroke="#AFA9EC" stroke-width="0.7"/>
+<text x="935" y="2803.5" font-size="9.5" fill="#3C3489" font-weight="400" text-anchor="middle">E1→E9 跌且广告没动→抢量判定</text>
+<polyline points="480,2632.5 500,2632.5 500,2812 1030,2812 1030,1821.5 1038,1821.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="480,2632.5 500,2632.5 500,2812 1030,2812 1030,1821.5 1038,1821.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<rect x="693.485" y="2803" width="133.03" height="18" rx="6" fill="#FFFFFF" stroke="#AFA9EC" stroke-width="0.7"/>
+<text x="760" y="2815.5" font-size="9.5" fill="#3C3489" font-weight="400" text-anchor="middle">E12→E11 修好链接后</text>
+<polyline points="2040,677.0 1990,677.0 1990,1745.5 1982,1745.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="2040,677.0 1990,677.0 1990,1745.5 1982,1745.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<polyline points="1980,1530.0 2025,1530.0 2025,460.0 2038,460.0" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1980,1530.0 2025,1530.0 2025,460.0 2038,460.0" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<polyline points="480,1762.5 510,1762.5 510,2836 2000,2836 2000,1582.5 2038,1582.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="480,1762.5 510,1762.5 510,2836 2000,2836 2000,1582.5 2038,1582.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<rect x="1178.83" y="2827" width="142.34" height="18" rx="6" fill="#FFFFFF" stroke="#AFA9EC" stroke-width="0.7"/>
+<text x="1250" y="2839.5" font-size="9.5" fill="#3C3489" font-weight="400" text-anchor="middle">E2→E10 归因先排除季节</text>
+<polyline points="2480,1745.5 2620,1745.5 2620,460.0 2482,460.0" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="2480,1745.5 2620,1745.5 2620,460.0 2482,460.0" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<rect x="2516.245" y="1093.75" width="207.51" height="18" rx="6" fill="#FFFFFF" stroke="#AFA9EC" stroke-width="0.7"/>
+<text x="2620" y="1106.25" font-size="9.5" fill="#3C3489" font-weight="400" text-anchor="middle">E10→E7 季节日历倒推备货/到仓/预热</text>
+<polyline points="1540,1107.0 1490,1107.0 1490,196 1010,196 1010,430.0 982,430.0" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1540,1107.0 1490,1107.0 1490,196 1010,196 1010,430.0 982,430.0" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<rect x="1169.52" y="187" width="160.96" height="18" rx="6" fill="#FFFFFF" stroke="#AFA9EC" stroke-width="0.7"/>
+<text x="1250" y="199.5" font-size="9.5" fill="#3C3489" font-weight="400" text-anchor="middle">E9→E3 抢量期放宽40/20</text>
+<polyline points="1540,1414.0 1500,1414.0 1500,216 1038,216 1038,639.5 982,639.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1540,1414.0 1500,1414.0 1500,216 1038,216 1038,639.5 982,639.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<rect x="1174.175" y="207" width="151.65" height="18" rx="6" fill="#FFFFFF" stroke="#AFA9EC" stroke-width="0.7"/>
+<text x="1250" y="219.5" font-size="9.5" fill="#3C3489" font-weight="400" text-anchor="middle">E9→E3 停止点回落25/7</text>
+<polyline points="2040,1347.0 2010,1347.0 2010,236 1020,236 1020,553.5 982,553.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="2040,1347.0 2010,1347.0 2010,236 1020,236 1020,553.5 982,553.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<rect x="1692.795" y="227" width="114.41" height="18" rx="6" fill="#FFFFFF" stroke="#AFA9EC" stroke-width="0.7"/>
+<text x="1750" y="239.5" font-size="9.5" fill="#3C3489" font-weight="400" text-anchor="middle">E10→E3 窗内放宽</text>
+<polyline points="1040,2242.5 990,2242.5 990,866.5 982,866.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1040,2242.5 990,2242.5 990,866.5 982,866.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<polyline points="1040,1535.5 1000,1535.5 1000,876.5 982,876.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1040,1535.5 1000,1535.5 1000,876.5 982,876.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<polyline points="980,1565.5 1010,1565.5 1010,783.5 1038,783.5" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="980,1565.5 1010,1565.5 1010,783.5 1038,783.5" fill="none" stroke="#7F77DD" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mP)"/>
+<text x="40" y="2888" font-size="12" fill="#5F5E5A" font-weight="500" text-anchor="start">横切控制层 · 闸位映射 (守在主闭环哪一段)</text>
+<rect x="40" y="2900" width="480" height="76" rx="10" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8"/>
+<text x="52" y="2920" font-size="11" fill="#791F1F" font-weight="500" text-anchor="start">风控双闸门</text>
+<text x="52" y="2938" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">守⑦: 时间闸默认一周/密集2-3天;</text>
+<text x="52" y="2952" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">点击闸累计达阈0单=异常不等时间</text>
+<text x="52" y="2967" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">[v5]点击闸按人: 小马10次/燕如5次</text>
+<rect x="536" y="2900" width="480" height="76" rx="10" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8"/>
+<text x="548" y="2920" font-size="11" fill="#791F1F" font-weight="500" text-anchor="start">冲突仲裁 [新增]</text>
+<text x="548" y="2938" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">守③→⑥: 断货/合规&gt;BuyBox&gt;ACoS</text>
+<text x="548" y="2952" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start"> &gt;销量&gt;积压; 并发只执行最高级</text>
+<rect x="1032" y="2900" width="480" height="76" rx="10" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8"/>
+<text x="1044" y="2920" font-size="11" fill="#791F1F" font-weight="500" text-anchor="start">数据延迟闸</text>
+<text x="1044" y="2938" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">守①→②: 归因期7天当日不决策;</text>
+<text x="1044" y="2952" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">调价24h内不评判; 滚动窗统一7天</text>
+<text x="1044" y="2967" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">[v5]一天拉一次; 当日触发即打标推送</text>
+<rect x="1528" y="2900" width="480" height="76" rx="10" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8"/>
+<text x="1540" y="2920" font-size="11" fill="#791F1F" font-weight="500" text-anchor="start">人工闸门</text>
+<text x="1540" y="2938" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">守⑥: 破保本/否核心词/预算+50%/</text>
+<text x="1540" y="2952" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">清货必须确认; CPC±10%内可自动</text>
+<rect x="2024" y="2900" width="480" height="76" rx="10" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8"/>
+<text x="2036" y="2920" font-size="11" fill="#791F1F" font-weight="500" text-anchor="start">动作冷却期 [新增]</text>
+<text x="2036" y="2938" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">守⑥→⑥: 同ASIN同维度48-72h</text>
+<text x="2036" y="2952" font-size="10" fill="#993C1D" font-weight="400" text-anchor="start">不重复调(对治调价内耗)</text>
+<polyline points="1540,549.5 1510,549.5 1510,2898" fill="none" stroke="#FAFAF8" stroke-width="6" opacity="0.95"/>
+<polyline points="1540,549.5 1510,549.5 1510,2898" fill="none" stroke="#A32D2D" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#mR)"/>
+<rect x="1438.83" y="2875" width="142.34" height="18" rx="6" fill="#FCEBEB" stroke="#F09595" stroke-width="0.7"/>
+<text x="1510" y="2887.5" font-size="9.5" fill="#791F1F" font-weight="400" text-anchor="middle">E8破保本/人工项→人工闸门</text>
+<text x="40" y="2870" font-size="10" fill="#534AB7" font-weight="400" text-anchor="start">跨事件流转边图例(12条): E1→E9 跌且广告没动转抢量判定 · E2→E10 归因先排除季节 · E9→E3 抢量期放宽/停止点回落 · E10→E3 窗内放宽 · E11→E3 手动组纳入整体管控 · E4→E5 否词共用动作 · E6→E3 预算出价按S1序 · E7→E9 可售&lt;补货冻结拉量 · E9→E7 竞品/BSR断货→查我方库存够不够冲[v5新增] · E12→E11 修好链接转里程碑 · E10→E7 季节日历倒推备货/到仓/预热 · 每事件.有效固化→回填L0词库阈值(闭环)</text>
+<text x="40" y="2998" font-size="12" fill="#5F5E5A" font-weight="500" text-anchor="start">风控判定顺序 · 7道闸 (不跳步)</text>
+<rect x="40" y="3006" width="340" height="46" rx="9" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="50" y="3025" font-size="10.5" fill="#2C2C2A" font-weight="500" text-anchor="start">闸1 数据可信?</text>
+<text x="50" y="3041" font-size="9.5" fill="#5F5E5A" font-weight="400" text-anchor="start">归因期/调价24h内不评判</text>
+<line x1="380" y1="3029" x2="390" y2="3029" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="392" y="3006" width="340" height="46" rx="9" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="402" y="3025" font-size="10.5" fill="#2C2C2A" font-weight="500" text-anchor="start">闸2 点击够吗?</text>
+<text x="402" y="3041" font-size="9.5" fill="#5F5E5A" font-weight="400" text-anchor="start">不够→继续观测别急调</text>
+<line x1="732" y1="3029" x2="742" y2="3029" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="744" y="3006" width="340" height="46" rx="9" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="754" y="3025" font-size="10.5" fill="#2C2C2A" font-weight="500" text-anchor="start">闸3 够且0单?</text>
+<text x="754" y="3041" font-size="9.5" fill="#5F5E5A" font-weight="400" text-anchor="start">→立即处理</text>
+<line x1="1084" y1="3029" x2="1094" y2="3029" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1096" y="3006" width="340" height="46" rx="9" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="1106" y="3025" font-size="10.5" fill="#2C2C2A" font-weight="500" text-anchor="start">闸4 整体后单组</text>
+<text x="1106" y="3041" font-size="9.5" fill="#5F5E5A" font-weight="400" text-anchor="start">先ASIN整体再下钻</text>
+<line x1="1436" y1="3029" x2="1446" y2="3029" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1448" y="3006" width="340" height="46" rx="9" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="1458" y="3025" font-size="10.5" fill="#2C2C2A" font-weight="500" text-anchor="start">闸5 库存够吗?</text>
+<text x="1458" y="3041" font-size="9.5" fill="#5F5E5A" font-weight="400" text-anchor="start">不够→冻结一切拉量</text>
+<line x1="1788" y1="3029" x2="1798" y2="3029" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="1800" y="3006" width="340" height="46" rx="9" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="1810" y="3025" font-size="10.5" fill="#2C2C2A" font-weight="500" text-anchor="start">闸6 冷却过了?</text>
+<text x="1810" y="3041" font-size="9.5" fill="#5F5E5A" font-weight="400" text-anchor="start">48-72h内不重复调</text>
+<line x1="2140" y1="3029" x2="2150" y2="3029" stroke="#5F5E5A" stroke-width="1.3" marker-end="url(#mG)"/>
+<rect x="2152" y="3006" width="340" height="46" rx="9" fill="#F1EFE8" stroke="#888780" stroke-width="0.8"/>
+<text x="2162" y="3025" font-size="10.5" fill="#2C2C2A" font-weight="500" text-anchor="start">闸7 人工确认?</text>
+<text x="2162" y="3041" font-size="9.5" fill="#5F5E5A" font-weight="400" text-anchor="start">破保本/否核心词/清货</text>
+<text x="40" y="3074" font-size="12" fill="#5F5E5A" font-weight="500" text-anchor="start">调整5维度 (底线+方向+v5数据)</text>
+<rect x="40" y="3082" width="238" height="88" rx="9" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="50" y="3100" font-size="10.5" fill="#0C447C" font-weight="500" text-anchor="start">CPC出价</text>
+<text x="50" y="3116" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">底线: 自动实际&lt;手动&lt;建议价</text>
+<text x="50" y="3130" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">销量涨+预算余→提; ACoS高→降</text>
+<text x="50" y="3146" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">[v5]手动出价=持平或略高于竞品CPC,</text>
+<text x="50" y="3160" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">且不超过后台建议竞价(0.5/0.8→0.5)</text>
+<rect x="288" y="3082" width="238" height="88" rx="9" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="298" y="3100" font-size="10.5" fill="#0C447C" font-weight="500" text-anchor="start">预算</text>
+<text x="298" y="3116" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">底线: 新品自动3/天(币种,</text>
+<text x="298" y="3130" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">不看客单价≈10); 转化涨+不足→加</text>
+<text x="298" y="3146" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">[v5]按词的订单量/流量大小分配,</text>
+<text x="298" y="3160" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">流量大的多给(SP搜索词报告)</text>
+<rect x="536" y="3082" width="238" height="88" rx="9" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="546" y="3100" font-size="10.5" fill="#0C447C" font-weight="500" text-anchor="start">ACoS</text>
+<text x="546" y="3116" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">底线: 分层25/40/50/保底25</text>
+<text x="546" y="3130" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">(TACoS 7/20/25/7); 整体先判再下钻</text>
+<text x="546" y="3146" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">[v5]有效性判定带: 订单量↑ 且 ACOS</text>
+<text x="546" y="3160" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">在 ±20% 平衡区间内 = 本次操作有效</text>
+<rect x="784" y="3082" width="238" height="88" rx="9" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="794" y="3100" font-size="10.5" fill="#0C447C" font-weight="500" text-anchor="start">CVR</text>
+<text x="794" y="3116" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">底线: &lt;10%触发动作</text>
+<text x="794" y="3130" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">查价→查文案意图→换匹配→否词</text>
+<text x="794" y="3146" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">[v5]按人标定: 燕如10% / 另一运营7%;</text>
+<text x="794" y="3160" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">口径(当日值vs周期均值)待确认</text>
+<rect x="1032" y="3082" width="238" height="88" rx="9" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="1042" y="3100" font-size="10.5" fill="#0C447C" font-weight="500" text-anchor="start">时间&amp;点击</text>
+<text x="1042" y="3116" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">底线: 一周; 密集2-3天</text>
+<text x="1042" y="3130" font-size="9.5" fill="#185FA5" font-weight="400" text-anchor="start">作为风控双闸输入(守⑦)</text>
+<text x="1042" y="3146" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">[v5]老品7天为一个维度; 新品更短</text>
+<text x="1042" y="3160" font-size="9.5" fill="#0C447C" font-weight="400" text-anchor="start">(提3天, 未定论); 高点击0单按人10/5次</text>
+<text x="1300" y="3074" font-size="12" fill="#5F5E5A" font-weight="500" text-anchor="start">附链1: 新品生命周期 SOP (E12→E11→E3 展开) · 广告组上限5=1自动+3关键词+1定位, SB不用</text>
+<rect x="1300" y="3098" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1310" y="3119" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">0 埋词先行</text>
+<text x="1310" y="3136" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">[v5]预埋=L0词库8层(见附链2)</text>
+<line x1="1590" y1="3125" x2="1598" y2="3125" stroke="#534AB7" stroke-width="1.3" marker-end="url(#mP)"/>
+<rect x="1600" y="3098" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1610" y="3119" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">1 上架开自动</text>
+<text x="1610" y="3136" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">预算3/天不看客单价</text>
+<line x1="1890" y1="3125" x2="1898" y2="3125" stroke="#534AB7" stroke-width="1.3" marker-end="url(#mP)"/>
+<rect x="1900" y="3098" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1910" y="3119" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">2 跑一周取出单词</text>
+<text x="1910" y="3136" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">[v5]取数: SP→搜索词报告</text>
+<line x1="2190" y1="3125" x2="2198" y2="3125" stroke="#534AB7" stroke-width="1.3" marker-end="url(#mP)"/>
+<rect x="2200" y="3098" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="2210" y="3119" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">3 匹配开手动精准</text>
+<text x="2210" y="3136" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">[v5]自动词订单量&gt;5即开手动</text>
+<line x1="2345" y1="3152" x2="2345" y2="3158" stroke="#534AB7" stroke-width="1.3" marker-end="url(#mP)"/>
+<rect x="2200" y="3160" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="2210" y="3181" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">4 逐个试跑</text>
+<text x="2210" y="3198" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">广泛→词组→精准不同时开</text>
+<line x1="2200" y1="3187" x2="2192" y2="3187" stroke="#534AB7" stroke-width="1.3" marker-end="url(#mP)"/>
+<rect x="1900" y="3160" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1910" y="3181" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">5 组上限5个</text>
+<text x="1910" y="3198" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">1自动+3关键词+1定位</text>
+<line x1="1900" y1="3187" x2="1892" y2="3187" stroke="#534AB7" stroke-width="1.3" marker-end="url(#mP)"/>
+<rect x="1600" y="3160" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1610" y="3181" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">6 阈值逐月收紧</text>
+<text x="1610" y="3198" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">50/25→月降10/5→保底25/7</text>
+<line x1="1600" y1="3187" x2="1592" y2="3187" stroke="#534AB7" stroke-width="1.3" marker-end="url(#mP)"/>
+<rect x="1300" y="3160" width="290" height="54" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1310" y="3181" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">7 转老品维稳</text>
+<text x="1310" y="3198" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">[v5]老品=FBA到仓&gt;180天</text>
+<text x="40" y="3248" font-size="12" fill="#5F5E5A" font-weight="500" text-anchor="start">附链2: L0 词库分层与算法 [v5] —— “回填L0词库/阈值”的具体构成, 供 0埋词先行 / E1提炼流量词 / E9抢量加词 / E4·E5否词 使用</text>
+<text x="40" y="3266" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]大前提: 我们不是品牌持有者, 做的是跟卖/铺货 → 要抓的是市场已被教育成熟的流量词, 用来蹭流量。抓取方式: 每个竞品ASIN的流量词用卖家精灵等工具反查抓取 → 全量抓出后做重合度去重 → 按下表分层</text>
+<text x="40" y="3282" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]为什么要把这些词都拉出来: 做市场判定时, 后面出方案会发现人群变了、场景变了、规格变了、搜索变了 —— 有了这些维度, 第二轮提升时才有想法可加</text>
+<rect x="40" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="50" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">① 产品词</text>
+<text x="50" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">定义: 品类大词(ABA排名中的大词,</text>
+<text x="50" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">如“杯子”), 单独拆出</text>
+<text x="50" y="3356.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: 大盘与趋势判断</text>
+<text x="50" y="3369.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">取数: ABA</text>
+<rect x="380" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="390" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">② 核心关键词</text>
+<text x="390" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">算法(初版): 所有候选ASIN流量词中,</text>
+<text x="390" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">重合度 &gt; 50% 且搜索量贡献达到设定占比</text>
+<text x="390" y="3356.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: 运营主投 —— 回答“哪些词我还没有</text>
+<text x="390" y="3369.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">但很匹配”“别人流量/销量高是不是因为</text>
+<text x="390" y="3383.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">这些词, 我要不要加预算”</text>
+<text x="390" y="3396.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">[缺口]现有组成逻辑不对, 需重构(已确认),</text>
+<text x="390" y="3410.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">算法待出; 要求尽量简化后评估可抓取性</text>
+<rect x="720" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="730" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">③ 混合需求词</text>
+<text x="730" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">算法(初版): 重合度低于阈值, 但该词对某个</text>
+<text x="730" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">竞品ASIN的单体流量贡献 &gt; 30%,</text>
+<text x="730" y="3356.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">且对方排名低于我</text>
+<text x="730" y="3369.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: 可抢词(第二梯队) → 供 E9 抢量加词</text>
+<rect x="1060" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1070" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">④ 探索词 (1/2/3级)</text>
+<text x="1070" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">定义: ABA级别很高但我排名不高的词;</text>
+<text x="1070" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">低流量的探索词分级后与自身关键词做匹配</text>
+<text x="1070" y="3356.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: 判断“要不要干”, 测试性投放</text>
+<rect x="1400" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1410" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">⑤ 排除词</text>
+<text x="1410" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">算法剔除</text>
+<text x="1410" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: 广告投放优化(否词)</text>
+<text x="1410" y="3356.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">承接: E4 整改无效该词否词 /</text>
+<text x="1410" y="3369.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">E5 同词2次触发→永久否词</text>
+<rect x="1740" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="1750" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">⑥ 规格词</text>
+<text x="1750" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">来源: 从每个ASIN页面直接提取</text>
+<text x="1750" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">(材质、尺寸、容量等)</text>
+<text x="1750" y="3356.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">只入数据库, 不呈现给销售</text>
+<text x="1750" y="3369.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: “某ASIN跑到我前面”时的</text>
+<text x="1750" y="3383.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">价格/规格/排名横向对比(接E8)</text>
+<rect x="2080" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="2090" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">⑦ 场景词</text>
+<text x="2090" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">来源: 每个ASIN页面直接提取后归类</text>
+<text x="2090" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: 场景变化判断(较简单)</text>
+<rect x="2420" y="3296" width="325" height="128" rx="9" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.8"/>
+<text x="2430" y="3313" font-size="10.5" fill="#3C3489" font-weight="500" text-anchor="start">⑧ 人群词</text>
+<text x="2430" y="3329.0" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">来源: 每个ASIN页面直接提取后归类</text>
+<text x="2430" y="3342.5" font-size="9.5" fill="#534AB7" font-weight="400" text-anchor="start">用途: 人群变化判断, 决定是否加人群</text>
+<text x="40" y="3444" font-size="10" fill="#0C447C" font-weight="400" text-anchor="start">[v5]搜索量算法: 可按 ABA 词的搜索量判断大类目趋势, 用于备货的初次判断(= E7 三级共振的“大势”) · [缺口]“购买率”相关算法(录音转写为“购买技术”, 疑为口误/转写误差)尚未研究, 后置讨论</text>
+<text x="40" y="3478" font-size="10" fill="#888780" font-weight="400" text-anchor="start">[存疑]=转录待与芳姐/小马核对 · [新增]=会上未覆盖补充维度 · [缺口]=会上确认缺失待拍板 · [v4改]=张Qi口径修正 · [v5]=10-23会议补入的阈值/口径/取数位置</text>
+<text x="40" y="3494" font-size="10" fill="#888780" font-weight="400" text-anchor="start">数据源: 20261020_183025.m4a 会议转录(v4基线) + 10-23运营SOP标准化会议总结.md(本次数据补充) · 看板字段口径: 第一版全量保留不裁剪, 区分“原始数据/计算后数据”并标注哪些字段实际有值; 80%字段已在“产品表现+SP/SPU广告”, 外部数据是主要缺口(=商品池+词表两件基建)</text>
+<text x="40" y="3510" font-size="10" fill="#888780" font-weight="400" text-anchor="start">本版未纳入(与运营SOP流程无关): IT侧工作汇报(全平台采集提速/1688选品推荐/速卖通/Temu/海外仓/RPA→CLI) · 平台合规变更(Temu面单接口/速卖通SKU @符号) · 待办排期与人员分工</text>
+<text x="40" y="3526" font-size="10" fill="#888780" font-weight="400" text-anchor="start">v5.0 = v4.0 流程原样 + 会议数据内联(未新增会议补充章节), 文字零遮挡</text></svg>
